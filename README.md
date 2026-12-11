@@ -12,10 +12,10 @@ Like its siblings, it is intentionally independent of the workspace codebase:
 - **No build step, no dependencies.** Plain HTML, CSS and a few lines of vanilla JS.
 - **Own assets.** `assets/` carries its own copies of the logo and favicon, so
   nothing in `apps/` is referenced at runtime.
-- **It describes; the app does.** The living curriculum — the page-by-page reader,
-  quizzes, reading points, progress and verifiable certificates — runs in the
-  SiteSurveyor app at `/academy`, where an account keeps your place. This site is
-  the signpost, not the classroom.
+- **It describes a design, not a shipped feature.** The Academy is not currently
+  part of the app — the public site and the academy module were removed from the
+  framework repository, which today ships sign-in and the workspace. This site
+  presents the curriculum design as it was specified.
 
 ## View it locally
 
@@ -51,9 +51,8 @@ sitesurveyor-academy/
 
 ## Content sources
 
-All copy is drawn from the Academy's own surfaces in the framework repository —
-`apps/web/src/pages/public/PublicAcademyPage.tsx` (the tagline), the three
-tracks and their blurbs from `lib/academy/curriculum.ts`, the 100% quiz pass
-bar (`QUIZ_PASS_PERCENT`), page-by-page reading points, the visitor/account split
-and the certificate rules from `AcademyExperience.tsx`. If the product changes,
-update this site to match.
+All copy is drawn from the Academy's design as it lived in the framework
+repository before the module was removed — the public page's tagline, the three
+tracks and their blurbs, the 100% quiz pass bar, the page-by-page reader with
+reading points, and the certificate rules. If the Academy returns, update this
+site to match what ships.

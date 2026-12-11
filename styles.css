@@ -281,6 +281,16 @@ h1 {
   padding: 6px 14px;
 }
 
+/* Status line under the hero chips: the honest word on what is shipped. */
+.status-note {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 14px 0 0;
+}
+
 /* ---------- Sections ---------- */
 
 .section {
